@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: gestion-produits-api
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gestion_produits
+    username: admin
+    password: secret123
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        generate_statistics: false
+    show-sql: false
+    open-in-view: false
+  
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+server:
+  servlet:
+    context-path: /api
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.gestionproduits: DEBUG
+
+app:
+  jwtSecret: your-secret-key-change-this-in-production-change-this-in-production-12345
+  jwtExpiration: 86400000

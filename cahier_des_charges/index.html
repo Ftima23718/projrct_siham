@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cahier des charges - Gestion des produits</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; line-height: 1.6; color: #222; background: #f7f9fc; }
+    h1, h2, h3 { color: #1f3557; }
+    section { background: #fff; padding: 18px 22px; border-radius: 12px; box-shadow: 0 0 20px rgba(0,0,0,0.05); margin-bottom: 18px; }
+    ul { margin: 0; padding-left: 1.25rem; }
+    li { margin-bottom: 8px; }
+    .highlight { color: #0f4c81; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Cahier des charges</h1>
+  <p>Étude et mise en place d'une application web de gestion des produits.</p>
+
+  <section>
+    <h2>1. Objectif</h2>
+    <p>Créer une application web permettant de gérer un catalogue de produits, le stock, les catégories et les utilisateurs avec une interface simple, sécurisée et responsive.</p>
+  </section>
+
+  <section>
+    <h2>2. Contexte</h2>
+    <ul>
+      <li>Gestion de produits pour un magasin ou une entreprise.</li>
+      <li>Suivi des quantités en stock.</li>
+      <li>Classification par catégories.</li>
+      <li>Contrôle des accès par rôle.</li>
+      <li>Rapports et statistiques.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Acteurs</h2>
+    <ul>
+      <li><span class="highlight">Administrateur</span> : gestion complète de l'application, des utilisateurs et des permissions.</li>
+      <li><span class="highlight">Gestionnaire produit</span> : création et modification des produits et catégories.</li>
+      <li><span class="highlight">Employé / vendeur</span> : consultation du stock, recherche et enregistrement de ventes.</li>
+      <li><span class="highlight">Système</span> : exécution des règles métiers et génération de rapports.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Périmètre fonctionnel</h2>
+    <ul>
+      <li>Gestion des produits (CRUD).</li>
+      <li>Gestion des catégories.</li>
+      <li>Suivi du stock et inventaire.</li>
+      <li>Authentification et gestion des utilisateurs.</li>
+      <li>Recherche et filtres.</li>
+      <li>Tableau de bord et statistiques.</li>
+      <li>Exports de rapports.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Fonctionnalités détaillées</h2>
+    <h3>5.1 Gestion des produits</h3>
+    <ul>
+      <li>Ajouter un produit.</li>
+      <li>Voir la fiche produit.</li>
+      <li>Modifier un produit.</li>
+      <li>Supprimer un produit.</li>
+      <li>Gérer prix, description, référence, stock, unité.</li>
+    </ul>
+    <h3>5.2 Gestion des catégories</h3>
+    <ul>
+      <li>Créer, modifier, supprimer des catégories.</li>
+      <li>Associer les produits à une catégorie.</li>
+    </ul>
+    <h3>5.3 Gestion du stock</h3>
+    <ul>
+      <li>Suivre les quantités disponibles.</li>
+      <li>Mettre à jour le stock automatiquement.</li>
+      <li>Générer des alertes de niveaux bas.</li>
+      <li>Conserver l'historique des mouvements.</li>
+    </ul>
+    <h3>5.4 Gestion des utilisateurs</h3>
+    <ul>
+      <li>Inscription, connexion et déconnexion.</li>
+      <li>Gestion des rôles et des permissions.</li>
+      <li>Protection des accès selon le rôle.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Contraintes techniques</h2>
+    <ul>
+      <li>Application web accessible depuis un navigateur.</li>
+      <li>Base de données relationnelle (MySQL, PostgreSQL ou SQLite).</li>
+      <li>API REST ou GraphQL.</li>
+      <li>Interface responsive.</li>
+      <li>Sécurité : authentification, autorisation, validation des données.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>7. Livrables</h2>
+    <ul>
+      <li>Spécifications fonctionnelles.</li>
+      <li>Maquettes et prototypes.</li>
+      <li>Diagrammes UML.</li>
+      <li>Code source frontend et backend.</li>
+      <li>Base de données et scripts d'installation.</li>
+      <li>Tests unitaires et d'intégration.</li>
+      <li>Documentation utilisateur et guide de déploiement.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Planning de travail</h2>
+    <ul>
+      <li>Sprint 1 : Conception et cahier des charges.</li>
+      <li>Sprint 2 : Architecture et backend de base.</li>
+      <li>Sprint 3 : Frontend et intégration API.</li>
+      <li>Sprint 4 : Stock, rapports et optimisation.</li>
+      <li>Sprint 5 : Tests, déploiement et documentation.</li>
+    </ul>
+  </section>
+
+</body>
+</html>
